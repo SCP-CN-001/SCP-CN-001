@@ -9,10 +9,10 @@
 
 ## About
 
-- I'm currently a Ph.D. student at Shanghai Jiao Tong University.
-- I'm affiliated with [CyberC3 Intelligent Vehicle Labs, Shanghai Jiao Tong University](https://cyberc3.sjtu.edu.cn/).
-- My current research interests are in driving decision-making and interactive driving simulation.
-- I'm the main maintainer of the repositories pinned on my profile. These projects are looking for collaborators!
+- I'm a Ph.D. student at Shanghai Jiao Tong University.
+- I'm affiliated with [CyberC3 Intelligent Vehicle Labs](https://cyberc3.sjtu.edu.cn/).
+- My research focuses on decision-making for autonomous driving and interactive driving simulation.
+- I maintain the repositories pinned below and welcome contributions and collaborations!
 
 ## Publications
 
@@ -80,9 +80,9 @@ Yi Cheng, Sujian Li, **Yueyuan Li**<br>
 Mobarakol Islam, **Yueyuan Li**, Hongliang Ren<br>
 *International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)*
 
-## Skill and Statistics
+## Skills and Statistics
 
-My main programming language is Python. Recently, I am learning C# and Rust for my project.
+Python is my primary programming language. I'm currently learning C# and Rust for my projects.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)
@@ -93,20 +93,4 @@ My main programming language is Python. Recently, I am learning C# and Rust for 
 ![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 
-<table><tr><td valign="top" width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=SCP-CN-001&show_icons=true&theme=transparent&count_private=true&hide_border=true" align="left" style="width: 100%" />
-
-</td><td valign="top" width="50%">
-<img src="https://github-profile-trophy.vercel.app/?username=SCP-CN-001&column=4&theme=transparent&no-bg=true&no-frame=true&margin-w=10" align="left" style="width: 100%" />
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-</td></tr>
-
-<tr><td valign="top" width="50%">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=SCP-CN-001&theme=transparent&hide_border=true" align="left" style="width: 100%" />
-  
-<!-- https://github.com/ryo-ma/github-profile-trophy -->
-
-</td><td valign="top" width="50%">
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=motacillaalba&theme=transparent&layout=compact&langs_count=12&hide_border=true" align="left" style="width: 100%" />
-
-</td></tr></table>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=SCP-CN-001&theme=transparent&hide_border=true)
